@@ -1,0 +1,81 @@
+{
+  "classes": [
+    {
+      "day": "Monday",
+      "name": "Data Structures",
+      "time": "09:00",
+      "end_time": "10:30",
+      "location": "Room 101, CS Building"
+    },
+    {
+      "day": "Monday",
+      "name": "Database Management",
+      "time": "11:00",
+      "end_time": "12:30",
+      "location": "Room 205, IT Building"
+    },
+    {
+      "day": "Monday",
+      "name": "Operating Systems Lab",
+      "time": "14:00",
+      "end_time": "16:00",
+      "location": "Lab 3, CS Building"
+    },
+    {
+      "day": "Tuesday",
+      "name": "Computer Networks",
+      "time": "10:00",
+      "end_time": "11:30",
+      "location": "Room 302, CS Building"
+    },
+    {
+      "day": "Tuesday",
+      "name": "Software Engineering",
+      "time": "13:00",
+      "end_time": "14:30",
+      "location": "Room 401, IT Building"
+    },
+    {
+      "day": "Wednesday",
+      "name": "Data Structures",
+      "time": "09:00",
+      "end_time": "10:30",
+      "location": "Room 101, CS Building"
+    },
+    {
+      "day": "Wednesday",
+      "name": "Web Development",
+      "time": "11:00",
+      "end_time": "12:30",
+      "location": "Lab 2, IT Building"
+    },
+    {
+      "day": "Thursday",
+      "name": "Computer Networks",
+      "time": "10:00",
+      "end_time": "11:30",
+      "location": "Room 302, CS Building"
+    },
+    {
+      "day": "Thursday",
+      "name": "Database Management Lab",
+      "time": "14:00",
+      "end_time": "16:00",
+      "location": "Lab 1, IT Building"
+    },
+    {
+      "day": "Friday",
+      "name": "Software Engineering",
+      "time": "09:00",
+      "end_time": "10:30",
+      "location": "Room 401, IT Building"
+    },
+    {
+      "day": "Friday",
+      "name": "Web Development Lab",
+      "time": "11:00",
+      "end_time": "13:00",
+      "location": "Lab 2, IT Building"
+    }
+  ]
+}
